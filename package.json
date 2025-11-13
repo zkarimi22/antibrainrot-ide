@@ -1,0 +1,50 @@
+{
+  "name": "antibrainrot-ide",
+  "displayName": "Anti-Brainrot IDE",
+  "description": "Logic puzzles to keep your mind sharp while AI is working",
+  "version": "0.0.1",
+  "publisher": "YOUR_PUBLISHER_NAME",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "puzzle",
+    "logic",
+    "brain",
+    "mental",
+    "game",
+    "challenge",
+    "ai",
+    "productivity"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/antibrainrot-ide"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "antibrainrot.togglePanel",
+        "title": "Toggle Logic Puzzle"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0",
+    "@types/node": "16.x",
+    "typescript": "^4.9.4"
+  }
+}
